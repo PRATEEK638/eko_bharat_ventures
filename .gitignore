@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+outputs/**
+!outputs/.gitkeep
+.vscode/
+*.egg-info/
+dist/
+build/
